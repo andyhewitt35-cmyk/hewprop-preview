@@ -126,7 +126,7 @@ p {
   text-decoration: none;
 }
 .brand img {
-  height: 48px;
+  height: 52px; /* 2x file (218 x 104) shown at 109 x 52, sharp on retina screens */
   width: auto;
 }
 .nav-toggle {
